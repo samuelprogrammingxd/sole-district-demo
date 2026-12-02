@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" data-type="place">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOLE DISTRICT — Sneaker &amp; Streetwear in NoDa, Charlotte</title>
+<meta name="description" content="SOLE DISTRICT is a sneaker and streetwear boutique in NoDa, Charlotte. New drops every Friday. Shop the latest pairs in store on North Davidson St.">
+<meta name="page-type" content="place">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#F6F3EE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F3EE; --surface:#FFFFFF; --surface2:#EDE8DE;
+  --ink:#111111; --muted:#6E6A63; --accent:#E8501A;
+  --border:#DDD6CB; --ease:cubic-bezier(0.23,1,0.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Archivo',system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding-left:32px;padding-right:32px}
+h1,h2,.display{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.01em}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.section{padding:96px 0}
+.section h2{font-size:clamp(44px,6vw,84px);margin:14px 0 16px}
+.lede{font-size:19px;color:var(--muted);max-width:560px}
+.rule{height:1px;background:var(--border);border:0}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--border)}
+.header-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.wordmark{font-family:'Anton',sans-serif;font-size:24px;letter-spacing:.04em;text-decoration:none;text-transform:uppercase}
+.wordmark span{color:var(--accent)}
+nav.main-nav{display:flex;gap:28px}
+nav.main-nav a{text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.04em}
+nav.main-nav a:hover{color:var(--accent)}
+.header-actions{display:flex;align-items:center;gap:12px}
+.bag-btn{background:var(--ink);color:#fff;border:1px solid var(--ink);padding:10px 18px;font-weight:700;font-size:14px;letter-spacing:.03em;transition:background .3s var(--ease),transform .3s var(--ease)}
+.bag-btn:hover{background:var(--accent);border-color:var(--accent)}
+.bag-btn:active{transform:scale(.97)}
+.bag-count{display:inline-block;min-width:20px;text-align:center;background:var(--accent);color:#fff;border-radius:999px;padding:1px 6px;margin-left:6px;font-size:12px}
+.menu-btn{display:none;background:none;border:1px solid var(--border);padding:10px 14px;font-weight:700;font-size:14px}
+.mobile-nav{display:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.hero.loaded .hero-img{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.18) 0%,rgba(17,17,17,.08) 45%,rgba(17,17,17,.78) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;padding:0 32px 56px;max-width:1280px;margin:0 auto;color:#fff}
+.hero h1{font-size:clamp(72px,13vw,176px);color:#fff}
+.hero h1 .accent{color:var(--accent)}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);transition:transform .7s var(--ease)}
+.hero.loaded h1 .line>span{transform:translateY(0)}
+.hero h1 .line:nth-child(2)>span{transition-delay:.12s}
+.hero-sub{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;margin-top:28px}
+.hero-sub p{font-size:19px;max-width:520px;font-weight:500}
+.hero-sub p strong{color:#fff}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;background:var(--accent);color:#fff;border:1px solid var(--accent);padding:15px 26px;font-weight:700;font-size:15px;letter-spacing:.02em;transition:background .3s var(--ease),transform .3s var(--ease)}
+.btn:hover{background:#c93f10;border-color:#c93f10}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--ink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{background:var(--accent);border-color:var(--accent)}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--accent);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent)}
+.marquee-track{display:inline-block;animation:marquee 22s linear infinite;font-family:'Anton',sans-serif;font-size:20px;letter-spacing:.06em;text-transform:uppercase}
+.marquee-track span{padding:0 18px}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- drops ---------- */
+.drops-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:48px}
+.drops-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.product{grid-column:span 4;background:var(--surface);border:1px solid var(--border);display:flex;flex-direction:column;transition:transform .35s var(--ease)}
+.product:hover{transform:translateY(-2px)}
+.product:nth-child(1){grid-column:span 7}
+.product:nth-child(1) .photo{aspect-ratio:16/10}
+.product:nth-child(2){grid-column:span 5}
+.product:nth-child(3){grid-column:span 5}
+.product:nth-child(4){grid-column:span 7}
+.product:nth-child(4) .photo{aspect-ratio:16/10}
+.photo{overflow:hidden;aspect-ratio:4/3;background:var(--surface2)}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.product:hover .photo img{transform:scale(1.03)}
+.product-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.product-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.product-name{font-weight:800;font-size:19px;line-height:1.2}
+.product-price{font-weight:800;font-size:19px;white-space:nowrap}
+.product-note{color:var(--muted);font-size:14px}
+.size-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.size-label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.size-btn{min-width:44px;min-height:44px;padding:8px 12px;background:var(--bg);border:1px solid var(--border);font-weight:700;font-size:14px;transition:background .25s var(--ease),border-color .25s var(--ease),color .25s var(--ease)}
+.size-btn:hover{border-color:var(--ink)}
+.size-btn.selected{background:var(--ink);color:#fff;border-color:var(--ink)}
+.add-btn{margin-top:auto;background:var(--ink);color:#fff;border:1px solid var(--ink);padding:14px 18px;font-weight:700;font-size:15px;transition:background .3s var(--ease),transform .3s var(--ease)}
+.add-btn:hover{background:var(--accent);border-color:var(--accent)}
+.add-btn:active{transform:scale(.98)}
+.size-error{color:var(--accent);font-size:13px;font-weight:700;display:none}
+.size-error.show{display:block}
+.demo-note{margin-top:20px;color:var(--muted);font-size:13px}
+
+/* ---------- story ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.story-photo{overflow:hidden}
+.story-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;transition:transform .5s var(--ease)}
+.story-photo:hover img{transform:scale(1.02)}
+.story-text h2{font-size:clamp(40px,5vw,68px)}
+.story-text p{margin-top:18px;font-size:18px;color:#3d3a35}
+.story-text p:first-of-type{margin-top:24px}
+.story-sign{margin-top:28px;font-family:'Anton',sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:.03em}
+.story-sign span{color:var(--accent)}
+
+/* ---------- lookbook ---------- */
+.lookbook{background:var(--ink);color:#fff}
+.lookbook h2{color:#fff}
+.lookbook .lede{color:#b9b4aa}
+.look-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.look-strip figure{overflow:hidden}
+.look-strip img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s var(--ease)}
+.look-strip figure:hover img{transform:scale(1.03)}
+.look-cap{margin-top:48px;font-size:15px;color:#b9b4aa;max-width:620px}
+
+/* ---------- how it works ---------- */
+.steps{margin-top:56px;border-top:1px solid var(--border)}
+.step{display:grid;grid-template-columns:120px 1fr 1.2fr;gap:32px;padding:36px 0;border-bottom:1px solid var(--border);align-items:start}
+.step-num{font-family:'Anton',sans-serif;font-size:64px;line-height:1;color:var(--accent)}
+.step h3{font-size:28px;font-weight:800;line-height:1.15}
+.step p{color:var(--muted);font-size:17px}
+
+/* ---------- visit ---------- */
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+.hours{margin-top:32px;width:100%;border-collapse:collapse}
+.hours th,.hours td{text-align:left;padding:14px 0;border-bottom:1px solid var(--border);font-size:17px}
+.hours th{font-weight:700}
+.hours td:last-child{text-align:right;font-weight:600}
+.visit-card{background:var(--surface);border:1px solid var(--border);padding:32px}
+.visit-card h3{font-size:24px;font-weight:800;margin-bottom:8px}
+.visit-card p{color:var(--muted);margin-bottom:20px}
+.visit-card .btn{width:100%;text-align:center}
+
+/* ---------- newsletter ---------- */
+.news{background:var(--surface2);padding:72px 0}
+.news-in{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.news h2{font-size:clamp(32px,4vw,52px);margin:0}
+.news-form{display:flex;gap:12px;flex-wrap:wrap}
+.news-form input{flex:1;min-width:260px;padding:15px 16px;border:1px solid var(--border);background:#fff;font-family:inherit;font-size:16px}
+.news-form input:focus{outline:3px solid var(--accent);outline-offset:1px}
+.news-msg{font-size:14px;font-weight:700;margin-top:10px;display:none}
+.news-msg.error{color:var(--accent);display:block}
+.news-msg.success{color:#1e7a34;display:block}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#fff;padding:56px 0 32px}
+.foot-grid{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
+.foot-grid .wordmark{color:#fff;font-size:32px}
+.foot-links{display:flex;gap:24px;flex-wrap:wrap}
+.foot-links a{color:#cfccc4;text-decoration:none;font-weight:600;font-size:14px}
+.foot-links a:hover{color:#fff}
+.foot-small{margin-top:40px;padding-top:24px;border-top:1px solid #33302c;color:#8f8b83;font-size:13px;line-height:1.7}
+
+/* ---------- bag drawer / toast ---------- */
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(400px,92vw);background:var(--surface);border-left:1px solid var(--border);z-index:90;transform:translateX(102%);transition:transform .4s var(--ease);display:flex;flex-direction:column;padding:28px}
+.drawer.open{transform:translateX(0)}
+.drawer h3{font-family:'Anton',sans-serif;font-size:28px;text-transform:uppercase}
+.drawer-close{background:none;border:1px solid var(--border);padding:8px 14px;font-weight:700}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.bag-items{flex:1;overflow:auto}
+.bag-item{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--border);font-size:15px}
+.bag-empty{color:var(--muted)}
+.bag-total{display:flex;justify-content:space-between;font-weight:800;font-size:18px;padding:18px 0}
+.overlay{position:fixed;inset:0;background:rgba(17,17,17,.45);z-index:80;opacity:0;pointer-events:none;transition:opacity .3s var(--ease)}
+.overlay.show{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:15px 22px;font-weight:700;font-size:15px;z-index:100;transition:transform .4s var(--ease);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+
+/* ---------- reveal motion (varied, not one fade everywhere) ---------- */
+.reveal{opacity:0}
+.reveal.in{opacity:1}
+.reveal-up{transform:translateY(28px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.reveal-up.in{transform:translateY(0)}
+.reveal-clip{clip-path:inset(0 0 100% 0);transition:opacity .5s var(--ease),clip-path .5s var(--ease)}
+.reveal-clip.in{clip-path:inset(0 0 0% 0)}
+.reveal-scale{transform:scale(.97);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.reveal-scale.in{transform:scale(1)}
+.drops-grid .product:nth-child(2){transition-delay:.08s}
+.drops-grid .product:nth-child(3){transition-delay:.16s}
+.drops-grid .product:nth-child(4){transition-delay:.24s}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .story-grid,.visit-grid{gap:40px}
+  .step{grid-template-columns:80px 1fr;grid-template-rows:auto auto}
+  .step p{grid-column:2}
+  .step-num{font-size:52px}
+}
+@media (max-width:768px){
+  .wrap{padding-left:20px;padding-right:20px}
+  .section{padding:64px 0}
+  nav.main-nav{display:none}
+  .menu-btn{display:block}
+  .mobile-nav{display:none;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--border);padding:8px 20px 20px}
+  .mobile-nav.open{display:flex}
+  .mobile-nav a{padding:14px 0;border-bottom:1px solid var(--border);text-decoration:none;font-weight:700;font-size:18px}
+  .hero-in{padding:0 20px 40px}
+  .drops-grid{grid-template-columns:1fr}
+  .product,.product:nth-child(1),.product:nth-child(2),.product:nth-child(3),.product:nth-child(4){grid-column:span 1}
+  .story-grid,.visit-grid{grid-template-columns:1fr}
+  .look-strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:12px}
+  .look-strip figure{flex:0 0 78vw;scroll-snap-align:start}
+  .step{grid-template-columns:1fr;gap:8px;padding:28px 0}
+  .step p{grid-column:1}
+  .news-form{width:100%}
+  .news-form input{flex:1}
+}
+@media (max-width:390px){
+  .hero h1{font-size:64px}
+  .btn{width:100%;text-align:center}
+  .hero-cta{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none;clip-path:none}
+  .hero h1 .line>span{transform:none}
+  .hero-img{transform:none}
+}
+</style>
+</head>
+<body>
+<a href="#drops" style="position:absolute;left:-9999px;top:0;background:#111;color:#fff;padding:12px" onfocus="this.style.left='8px'" onblur="this.style.left='-9999px'">Skip to drops</a>
+
+<header>
+  <div class="wrap header-in">
+    <a class="wordmark" href="#top">SOLE<span>DISTRICT</span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#drops">Drops</a>
+      <a href="#story">Story</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#how">How a drop works</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="header-actions">
+      <button class="bag-btn" id="bagBtn" type="button" aria-label="Open bag">Bag<span class="bag-count" id="bagCount">0</span></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="#drops">Drops</a>
+    <a href="#story">Story</a>
+    <a href="#lookbook">Lookbook</a>
+    <a href="#how">How a drop works</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- 2 · HERO -->
+  <section class="hero" id="hero" aria-label="SOLE DISTRICT hero">
+    <img class="hero-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Red Nike sneaker against a red background" fetchpriority="high">
+    <div class="hero-in">
+      <h1><span class="line"><span>Wear</span></span><span class="line"><span>the <span class="accent">city.</span></span></span></h1>
+      <div class="hero-sub">
+        <p><strong>New drops every Friday in Charlotte.</strong><br>Sneakers and streetwear, picked in person in NoDa — not ordered blind off a list.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#drops">Shop this week's drop</a>
+          <a class="btn ghost" href="#visit">Visit NoDa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track"><span>New drops every Friday</span><span>•</span><span>NoDa — Charlotte</span><span>•</span><span>In store first</span><span>•</span><span>Limited pairs, no restock</span><span>•</span><span>New drops every Friday</span><span>•</span><span>NoDa — Charlotte</span><span>•</span><span>In store first</span><span>•</span><span>Limited pairs, no restock</span><span>•</span></div>
+  </div>
+
+  <!-- 4 · FEATURED DROPS -->
+  <section class="section" id="drops">
+    <div class="wrap">
+      <div class="drops-head">
+        <div>
+          <p class="eyebrow">This Friday — 4 pairs</p>
+          <h2 class="reveal reveal-clip">Featured drops</h2>
+          <p class="lede">Four pairs on the wall this week. Pick a size, add it to your bag, and come get it in NoDa before it's gone.</p>
+        </div>
+      </div>
+
+      <div class="drops-grid">
+        <article class="product reveal reveal-up" data-name="District Runner 'Volt'" data-price="128">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="District Runner Volt sneaker, side view" loading="lazy"></div>
+          <div class="product-body">
+            <div class="product-top"><h3 class="product-name">District Runner &lsquo;Volt&rsquo;</h3><span class="product-price">$128</span></div>
+            <p class="product-note">Light mesh runner in volt yellow. Built for all-day wear around the city.</p>
+            <div class="size-row" role="group" aria-label="Choose a size for District Runner Volt"><span class="size-label">Size — US</span>
+              <button type="button" class="size-btn">8</button><button type="button" class="size-btn">9</button><button type="button" class="size-btn">10</button><button type="button" class="size-btn">11</button><button type="button" class="size-btn">12</button>
+            </div>
+            <p class="size-error">Pick a size first.</p>
+            <button type="button" class="add-btn">Add to bag — $128</button>
+          </div>
+        </article>
+
+        <article class="product reveal reveal-up" data-name="Court Classic 'Cream'" data-price="110">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Court Classic Cream sneaker on a plain background" loading="lazy"></div>
+          <div class="product-body">
+            <div class="product-top"><h3 class="product-name">Court Classic &lsquo;Cream&rsquo;</h3><span class="product-price">$110</span></div>
+            <p class="product-note">Clean cream leather court shoe. Goes with everything in the shop.</p>
+            <div class="size-row" role="group" aria-label="Choose a size for Court Classic Cream"><span class="size-label">Size — US</span>
+              <button type="button" class="size-btn">8</button><button type="button" class="size-btn">9</button><button type="button" class="size-btn">10</button><button type="button" class="size-btn">11</button><button type="button" class="size-btn">12</button>
+            </div>
+            <p class="size-error">Pick a size first.</p>
+            <button type="button" class="add-btn">Add to bag — $110</button>
+          </div>
+        </article>
+
+        <article class="product reveal reveal-up" data-name="Street Runner 'Ember'" data-price="135">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Street Runner Ember sneaker, red and black" loading="lazy"></div>
+          <div class="product-body">
+            <div class="product-top"><h3 class="product-name">Street Runner &lsquo;Ember&rsquo;</h3><span class="product-price">$135</span></div>
+            <p class="product-note">Bold red runner with a thick sole. The loudest pair on this week's wall.</p>
+            <div class="size-row" role="group" aria-label="Choose a size for Street Runner Ember"><span class="size-label">Size — US</span>
+              <button type="button" class="size-btn">8</button><button type="button" class="size-btn">9</button><button type="button" class="size-btn">10</button><button type="button" class="size-btn">11</button><button type="button" class="size-btn">12</button>
+            </div>
+            <p class="size-error">Pick a size first.</p>
+            <button type="button" class="add-btn">Add to bag — $135</button>
+          </div>
+        </article>
+
+        <article class="product reveal reveal-up" data-name="Low 'Sun'" data-price="98">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Low Sun sneaker in yellow" loading="lazy"></div>
+          <div class="product-body">
+            <div class="product-top"><h3 class="product-name">Low &lsquo;Sun&rsquo;</h3><span class="product-price">$98</span></div>
+            <p class="product-note">Low-cut yellow sneaker, simple and easy to wear every day.</p>
+            <div class="size-row" role="group" aria-label="Choose a size for Low Sun"><span class="size-label">Size — US</span>
+              <button type="button" class="size-btn">8</button><button type="button" class="size-btn">9</button><button type="button" class="size-btn">10</button><button type="button" class="size-btn">11</button><button type="button" class="size-btn">12</button>
+            </div>
+            <p class="size-error">Pick a size first.</p>
+            <button type="button" class="add-btn">Add to bag — $98</button>
+          </div>
+        </article>
+      </div>
+      <p class="demo-note">Demo prices. Pairs shown are demo models for this concept site.</p>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- 5 · STORY -->
+  <section class="section" id="story">
+    <div class="wrap story-grid">
+      <div class="story-photo reveal reveal-scale"><img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Row of sneakers on display in a shop" loading="lazy"></div>
+      <div class="story-text">
+        <p class="eyebrow">The shop</p>
+        <h2 class="reveal reveal-up">A small shop in NoDa, run by people who wear what they sell.</h2>
+        <p>SOLE DISTRICT started with one wall of shoes and a simple idea: if a pair is worth your money, you should be able to hold it, try it on, and ask someone who actually wears it.</p>
+        <p>Every Friday the wall changes. Four new pairs, picked for Charlotte — runners you can walk all day in, court shoes that go with anything, and one loud pair for the people who want to be seen.</p>
+        <p class="story-sign">NoDa, Charlotte <span>— since day one</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · LOOKBOOK -->
+  <section class="section lookbook" id="lookbook">
+    <div class="wrap">
+      <p class="eyebrow">Lookbook</p>
+      <h2 class="reveal reveal-clip">Worn in Charlotte.</h2>
+      <p class="lede">Three pairs from the wall, the way they actually look off the shelf — on the street, not in a studio.</p>
+      <div class="look-strip">
+        <figure class="reveal reveal-scale"><img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="White sneakers worn with jeans on a city street" loading="lazy"></figure>
+        <figure class="reveal reveal-scale"><img src="https://images.unsplash.com/photo-1512374382149-233c42b6a83b?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Black sneaker close-up on pavement" loading="lazy"></figure>
+        <figure class="reveal reveal-scale"><img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Sneaker held up against a plain wall" loading="lazy"></figure>
+      </div>
+      <p class="look-cap">Swipe sideways on your phone to see all three. The pairs change every Friday, so what you see here is this week's wall — not last month's.</p>
+    </div>
+  </section>
+
+  <!-- 7 · HOW A DROP WORKS -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <p class="eyebrow">How a drop works</p>
+      <h2 class="reveal reveal-clip">Friday, in three steps.</h2>
+      <div class="steps">
+        <div class="step reveal reveal-up">
+          <div class="step-num">01</div>
+          <h3>Friday morning, the wall changes</h3>
+          <p>Four new pairs go up in the shop and on this page. When a size sells out, it's gone — no restock, no waitlist.</p>
+        </div>
+        <div class="step reveal reveal-up">
+          <div class="step-num">02</div>
+          <h3>Pick your size, hold your pair</h3>
+          <p>Choose your US size here and add it to your bag, or come in and try it on in the shop before you decide.</p>
+        </div>
+        <div class="step reveal reveal-up">
+          <div class="step-num">03</div>
+          <h3>Come to NoDa and walk out in them</h3>
+          <p>Pay in store, try them on the floor, and leave wearing them if you want. That's the whole point of a local shop.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <!-- 8 · VISIT -->
+  <section class="section" id="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="eyebrow">Visit</p>
+        <h2 class="reveal reveal-clip">Come to NoDa.</h2>
+        <p class="lede">We're on North Davidson St, in the middle of NoDa's art district — murals, coffee, and food all on the same block.</p>
+        <table class="hours">
+          <tr><th scope="row">Monday — Saturday</th><td>11:00 AM — 8:00 PM</td></tr>
+          <tr><th scope="row">Sunday</th><td>12:00 PM — 6:00 PM</td></tr>
+          <tr><th scope="row">Friday drops</th><td>Doors at 11:00 AM</td></tr>
+        </table>
+      </div>
+      <div class="visit-card reveal reveal-scale">
+        <h3>SOLE DISTRICT</h3>
+        <p>North Davidson St<br>NoDa, Charlotte, NC</p>
+        <a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=NoDa+Charlotte+NC" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="news" aria-label="Friday drop list">
+    <div class="wrap news-in">
+      <h2>Get the Friday<br>drop list first.</h2>
+      <form class="news-form" id="newsForm" novalidate>
+        <label for="newsEmail" style="position:absolute;left:-9999px">Email address</label>
+        <input type="email" id="newsEmail" name="email" placeholder="you@example.com" autocomplete="email">
+        <button class="btn dark" type="submit">Sign me up</button>
+        <p class="news-msg" id="newsMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="wordmark" href="#top">SOLE<span>DISTRICT</span></a>
+      <div class="foot-links">
+        <a href="#drops">Drops</a>
+        <a href="#story">Story</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#how">How a drop works</a>
+        <a href="#visit">Visit</a>
+      </div>
+    </div>
+    <p class="foot-small">Demo concept site — SOLE DISTRICT is a made-up shop used to show what a website for a real Charlotte sneaker boutique could look like. Prices, pairs, and hours are demo details.<br>Photographs: Unsplash.</p>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Your bag">
+  <div class="drawer-head"><h3>Your bag</h3><button class="drawer-close" id="drawerClose" type="button">Close</button></div>
+  <div class="bag-items" id="bagItems"><p class="bag-empty">Your bag is empty. Pick a size on a pair and add it.</p></div>
+  <div class="bag-total"><span>Total</span><span id="bagTotal">$0</span></div>
+  <button class="btn" id="checkoutBtn" type="button">Checkout</button>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Hero entrance once */
+  document.getElementById("hero").classList.add("loaded");
+
+  /* Scroll reveal — varied, not one fade on every section */
+  var revealEls = document.querySelectorAll(".reveal");
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById("menuBtn");
+  var mobileNav = document.getElementById("mobileNav");
+  menuBtn.addEventListener("click", function(){
+    var open = mobileNav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.textContent = open ? "Close" : "Menu";
+  });
+  mobileNav.querySelectorAll("a").forEach(function(a){
+    a.addEventListener("click", function(){
+      mobileNav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "Menu";
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast"), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2800);
+  }
+
+  /* Bag */
+  var bag = [];
+  var bagCount = document.getElementById("bagCount");
+  var bagItems = document.getElementById("bagItems");
+  var bagTotal = document.getElementById("bagTotal");
+  var drawer = document.getElementById("drawer");
+  var overlay = document.getElementById("overlay");
+
+  function renderBag(){
+    bagCount.textContent = bag.length;
+    if (!bag.length) {
+      bagItems.innerHTML = '<p class="bag-empty">Your bag is empty. Pick a size on a pair and add it.</p>';
+      bagTotal.textContent = "$0";
+      return;
+    }
+    var total = 0, html = "";
+    bag.forEach(function(item, i){
+      total += item.price;
+      html += '<div class="bag-item"><span>' + item.name + ' — US ' + item.size + '</span><span>$' + item.price + '</span></div>';
+    });
+    bagItems.innerHTML = html;
+    bagTotal.textContent = "$" + total;
+  }
+  function openDrawer(){ drawer.classList.add("open"); overlay.classList.add("show"); }
+  function closeDrawer(){ drawer.classList.remove("open"); overlay.classList.remove("show"); }
+  document.getElementById("bagBtn").addEventListener("click", openDrawer);
+  document.getElementById("drawerClose").addEventListener("click", closeDrawer);
+  overlay.addEventListener("click", closeDrawer);
+  document.getElementById("checkoutBtn").addEventListener("click", function(){
+    if (!bag.length) { showToast("Your bag is empty — add a pair first."); return; }
+    showToast("Demo site — checkout isn't live. Come to NoDa to get your pair.");
+  });
+
+  /* Products: size select + add to bag (size required) */
+  document.querySelectorAll(".product").forEach(function(card){
+    var sizeBtns = card.querySelectorAll(".size-btn");
+    var error = card.querySelector(".size-error");
+    var selected = null;
+    sizeBtns.forEach(function(btn){
+      btn.addEventListener("click", function(){
+        sizeBtns.forEach(function(b){ b.classList.remove("selected"); b.setAttribute("aria-pressed","false"); });
+        btn.classList.add("selected");
+        btn.setAttribute("aria-pressed","true");
+        selected = btn.textContent.trim();
+        error.classList.remove("show");
+      });
+    });
+    card.querySelector(".add-btn").addEventListener("click", function(){
+      if (!selected) {
+        error.classList.add("show");
+        showToast("Pick a size first.");
+        return;
+      }
+      bag.push({ name: card.dataset.name, price: parseInt(card.dataset.price, 10), size: selected });
+      renderBag();
+      showToast(card.dataset.name + " — US " + selected + " added to your bag.");
+    });
+  });
+
+  /* Newsletter: real validation + success state */
+  var form = document.getElementById("newsForm");
+  var email = document.getElementById("newsEmail");
+  var msg = document.getElementById("newsMsg");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var val = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+      msg.textContent = "Enter a valid email address, like you@example.com.";
+      msg.className = "news-msg error";
+      email.focus();
+      return;
+    }
+    msg.textContent = "You're on the list — the Friday drop list is coming to " + val + ".";
+    msg.className = "news-msg success";
+    form.querySelector("button[type=submit]").textContent = "You're in";
+    email.value = "";
+  });
+})();
+</script>
+</body>
+</html>
